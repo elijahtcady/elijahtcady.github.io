@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://elijahtcady.github.io/sitemap.xml
